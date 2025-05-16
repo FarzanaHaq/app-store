@@ -1,0 +1,186 @@
+[
+  {
+    "id": "app001",
+    "name": "Programming Hero",
+    "developer": "Programming Hero Ltd.",
+    "thumbnail": "https://i.ibb.co/yBGFfPRm/programminghero-logo.jpg",
+    "banner": "https://i.ibb.co/vj5rT68/programming-hero-banner.jpg",
+    "downloads": 3500000,
+    "category": "Education",
+    "rating": 4.8,
+    "description": "Programming Hero is a fun and interactive way to learn programming. Whether you're a beginner or looking to brush up your skills, this app makes learning to code exciting and practical.",
+    "features": [
+      "Interactive coding lessons",
+      "Real-world projects",
+      "Gamified learning experience"
+    ],
+    "reviews": [
+      {
+        "user": "coder_nadia",
+        "rating": 5,
+        "comment": "Best app for beginners! The lessons are super easy to follow and engaging."
+      }
+    ]
+  },
+  {
+    "id": "app002",
+    "name": "Focus Keeper",
+    "developer": "Pomodoro Apps Inc.",
+    "thumbnail": "https://i.ibb.co/1Yp8TsGp/unnamed.png",
+    "banner": "https://i.ibb.co/DbwNntD/focus-keeper-banner.jpg",
+    "downloads": 1200000,
+    "category": "Productivity",
+    "rating": 4.5,
+    "description": "Focus Keeper helps you stay productive using the Pomodoro Technique. Great for students, freelancers, and professionals alike.",
+    "features": [
+      "Pomodoro timer",
+      "Custom session lengths",
+      "Productivity reports"
+    ],
+    "reviews": [
+      {
+        "user": "task_master",
+        "rating": 4,
+        "comment": "Simple and effective timer that keeps me focused."
+      }
+    ]
+  },
+  {
+    "id": "app003",
+    "name": "Duolingo",
+    "developer": "Duolingo Inc.",
+    "thumbnail": "https://i.ibb.co/tw5W2tMJ/unnamed-1.png",
+    "banner": "https://i.ibb.co/YZwYp9V/duolingo-banner.jpg",
+    "downloads": 100000000,
+    "category": "Education",
+    "rating": 4.7,
+    "description": "Learn new languages in a fun and engaging way with Duolingo. Bite-sized lessons help you build skills daily.",
+    "features": [
+      "Multiple languages",
+      "Gamified experience",
+      "Daily streak rewards"
+    ],
+    "reviews": [
+      {
+        "user": "polyglot_lena",
+        "rating": 5,
+        "comment": "Learning Spanish has never been so fun!"
+      }
+    ]
+  },
+  {
+    "id": "app004",
+    "name": "Notion",
+    "developer": "Notion Labs, Inc.",
+    "thumbnail": "https://i.ibb.co/5hk49NqY/images.png",
+    "banner": "https://i.ibb.co/9qsxtKR/notion-banner.jpg",
+    "downloads": 15000000,
+    "category": "Productivity",
+    "rating": 4.6,
+    "description": "All-in-one workspace for notes, tasks, wikis, and databases. Organize your life and work with Notion.",
+    "features": [
+      "Customizable pages",
+      "Collaboration tools",
+      "Cross-platform sync"
+    ],
+    "reviews": [
+      {
+        "user": "organize_me",
+        "rating": 5,
+        "comment": "My entire life is in Notion. Can’t live without it!"
+      }
+    ]
+  },
+  {
+    "id": "app005",
+    "name": "Clash Royale",
+    "developer": "Supercell",
+    "thumbnail": "https://i.ibb.co/CK2w6S7G/clash-royale-clash-royale-icon.jpg",
+    "banner": "https://i.ibb.co/xFqHkzN/clash-royale-banner.jpg",
+    "downloads": 500000000,
+    "category": "Gaming",
+    "rating": 4.4,
+    "description": "Real-time multiplayer battles with your favorite Clash characters. Collect cards, build decks, and dominate the arena!",
+    "features": [
+      "PvP battles",
+      "Card upgrades",
+      "Clan wars"
+    ],
+    "reviews": [
+      {
+        "user": "royale_king",
+        "rating": 5,
+        "comment": "Addictive game with great strategy elements!"
+      }
+    ]
+  },
+  {
+    "id": "app006",
+    "name": "Khan Academy",
+    "developer": "Khan Academy",
+    "thumbnail": "https://i.ibb.co/4LvFjWt/unnamed.jpg",
+    "banner": "https://i.ibb.co/Pjvm9Y8/khan-academy-banner.jpg",
+    "downloads": 20000000,
+    "category": "Education",
+    "rating": 4.9,
+    "description": "Free educational resources on math, science, economics, and more. Learn at your own pace with video lessons and practice problems.",
+    "features": [
+      "Thousands of lessons",
+      "Interactive exercises",
+      "Progress tracking"
+    ],
+    "reviews": [
+      {
+        "user": "learner_joe",
+        "rating": 5,
+        "comment": "Absolutely love how accessible and thorough the content is."
+      }
+    ]
+  },
+  {
+    "id": "app007",
+    "name": "Among Us",
+    "developer": "Innersloth LLC",
+    "thumbnail": "https://i.ibb.co/3mp7y45g/58dad7ac070993e99d4c9f495898e5459c7aca5e133a1ff630468f1275f0d6fc-200.webp",
+    "banner": "https://i.ibb.co/MPp1j5D/among-us-banner.jpg",
+    "downloads": 500000000,
+    "category": "Gaming",
+    "rating": 4.2,
+    "description": "Play online or over local WiFi with 4-15 players as you attempt to prep your spaceship for departure. Beware of impostors!",
+    "features": [
+      "Multiplayer gameplay",
+      "Custom game settings",
+      "Cosmetics and skins"
+    ],
+    "reviews": [
+      {
+        "user": "sus_detective",
+        "rating": 4,
+        "comment": "Great fun with friends! Needs better anti-cheat though."
+      }
+    ]
+  },
+  {
+    "id": "app008",
+    "name": "Todoist",
+    "developer": "Doist Inc.",
+    "thumbnail": "https://i.ibb.co/bydswMV/image.png",
+    "banner": "https://i.ibb.co/kMSyspc/todoist-banner.jpg",
+    "downloads": 10000000,
+    "category": "Productivity",
+    "rating": 4.7,
+    "description": "Manage your tasks and stay organized with Todoist. Whether it’s for work or personal life, never miss a deadline again.",
+    "features": [
+      "Task prioritization",
+      "Recurring reminders",
+      "Project labels and filters"
+    ],
+    "reviews": [
+      {
+        "user": "plan_guru",
+        "rating": 5,
+        "comment": "Helps me keep track of everything from groceries to goals."
+      }
+    ]
+  }
+]
